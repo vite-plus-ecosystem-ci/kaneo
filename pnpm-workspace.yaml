@@ -50,8 +50,8 @@ overrides:
   body-parser: ">=2.4.0 <3"
   source-map-js: ">=1.2.2 <2"
   katex: 0.19.1
-  vite@*: "catalog:"
-  vitest@*: "catalog:"
+  vite@*: 'catalog:'
+  vitest@*: 'catalog:'
 patchedDependencies:
   # Preserve compatibility while upstream fixes remain unavailable.
   # Preserve Kaneo's stored-role and invitation response contracts.
@@ -67,17 +67,15 @@ allowBuilds:
   better-sqlite3: true
   esbuild: true
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@1.6.0
-  vitest: 5.1.0
-  vite-plus: 1.6.0
-  "@vitest/coverage-v8": 5.1.0
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91
+  vitest: 5.1.2
+  vite-plus: 0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91
+  "@vitest/coverage-v8": 5.1.2
 peerDependencyRules:
   allowAny:
     - vite
-    - vitest
   allowedVersions:
-    vite: "*"
-    vitest: "*"
+    vite: '*'
 minimumReleaseAgeExclude:
   - "@aws-sdk/checksums@3.1001.6"
   - "@aws-sdk/client-s3@3.1157.0"
@@ -121,3 +119,13 @@ minimumReleaseAgeExclude:
   - minimatch@11.0.4
   - qs@6.16.2
   - seroval@1.6.11
+  - "@voidzero-dev/vite-plus-core@0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91"
+  - "@voidzero-dev/vite-plus-darwin-arm64@0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91"
+  - "@voidzero-dev/vite-plus-darwin-x64@0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91"
+  - "@voidzero-dev/vite-plus-linux-arm64-gnu@0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91"
+  - "@voidzero-dev/vite-plus-linux-arm64-musl@0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91"
+  - "@voidzero-dev/vite-plus-linux-x64-gnu@0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91"
+  - "@voidzero-dev/vite-plus-linux-x64-musl@0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91"
+  - "@voidzero-dev/vite-plus-win32-arm64-msvc@0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91"
+  - "@voidzero-dev/vite-plus-win32-x64-msvc@0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91"
+  - vite-plus@0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91
