@@ -26,7 +26,7 @@ permissions:
 jobs:
   apk:
     if: github.event_name == 'pull_request'
-    runs-on: blacksmith-4vcpu-ubuntu-2404
+    runs-on: ubuntu-24.04
     timeout-minutes: 60
     env:
       SIGNED_WITH: debug
@@ -107,7 +107,7 @@ jobs:
   release-apk:
     if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
     environment: android-release
-    runs-on: blacksmith-4vcpu-ubuntu-2404
+    runs-on: ubuntu-24.04
     timeout-minutes: 60
     env:
       SIGNED_WITH: release
