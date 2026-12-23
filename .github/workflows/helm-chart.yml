@@ -34,7 +34,7 @@ jobs:
 
   publish:
     if: inputs.version != '' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/heads/maintenance/'))
-    runs-on: blacksmith-4vcpu-ubuntu-2404
+    runs-on: ubuntu-24.04
     needs: validate
     permissions:
       contents: read
